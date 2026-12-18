@@ -80,8 +80,8 @@ kb-assistant/
 ## Setup
 
 ```bash
-git clone <your-repo-url>
-cd kb-assistant
+git clone https://github.com/SUDHLMR2/kbassistant.git
+cd kbassistant
 python -m venv .venv
 # Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
