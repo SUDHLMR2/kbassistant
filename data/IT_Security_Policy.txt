@@ -1,0 +1,25 @@
+Nimbus Technologies Pvt. Ltd. - IT and Information Security Policy
+
+1. Passwords
+Passwords must be at least 12 characters long and include upper-case letters, lower-case letters, a number and a special character. Passwords must be changed every 90 days. The last 5 passwords cannot be reused. Accounts lock after 5 failed login attempts; locked accounts unlock automatically after 30 minutes or can be unlocked by the IT Service Desk.
+
+2. Multi-Factor Authentication
+Multi-factor authentication (MFA) using the Microsoft Authenticator app is mandatory for email, VPN and all cloud applications.
+
+3. VPN
+VPN (GlobalProtect) is mandatory when accessing internal systems from outside the office. To reset your VPN password, go to https://reset.nimbustech.example, verify with MFA, and set a new password. The VPN password is the same as your network login password.
+
+4. Laptops and Devices
+Every employee receives a company laptop, which is refreshed every 4 years. Personal devices may only access email and Teams through the Intune company portal. Lost or stolen devices must be reported to the IT Service Desk within 24 hours.
+
+5. Software
+Only software from the Company Portal may be installed. Requests for other software must be raised as a ticket and approved by IT Security. Use of unapproved AI tools with company data is prohibited; the approved AI assistant is listed on the intranet.
+
+6. Data Handling
+Confidential data must not be stored on USB drives or personal cloud storage. USB storage is blocked by default; exceptions require IT Security approval.
+
+7. Reporting Incidents
+Suspected phishing emails must be reported using the 'Report Phish' button in Outlook. Security incidents must be reported to security@nimbustech.example immediately.
+
+8. Service Desk Hours
+The IT Service Desk is available 8:00 AM to 8:00 PM on weekdays. P1 (critical) incidents are supported 24x7 on +91-80-4000-4357.
